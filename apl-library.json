@@ -1,0 +1,20 @@
+{
+  "name": "expecttest",
+  "package": "expecttest",
+  "version": "1.0.0",
+  "title": "مكتبة expecttest — مكتبة expecttest للغة APL للغة APL",
+  "description": "مكتبة expecttest للغة APL. كلمات عربية للغة APL تلف حزمة expecttest.",
+  "entry": "expecttest_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "expecttest"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "expecttest"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-expecttest"
+}
